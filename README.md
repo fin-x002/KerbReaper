@@ -37,13 +37,6 @@ set one (abusing write permission on the `servicePrincipalName`
 attribute), prints the hash, and deletes the temporary SPN again. This
 is called **targeted Kerberoasting**.
 
-> **Credit:** KerbReaper is a clean
-> (GPL-3.0). The original tool did all of this in a single file;
-> KerbReaper splits it into `cli.py`, `ldap_client.py`, `kerberos.py`
-> and `logger.py`, and fixes the original's AES bug (the AES128/AES256
-> hash formatting called `.decode)` instead of `.decode()`). All
-> original flags are kept, so existing usage works unchanged.
-
 > ⚠️ **Use only on Active Directory environments you are authorised to
 > test** — your own lab, HTB / HackSmarter machines, or an authorised
 > engagement. Setting SPNs on accounts you do not own is an attack.
