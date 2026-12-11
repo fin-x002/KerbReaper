@@ -1,0 +1,30 @@
+# KerbReaper — based on ShutdownRepo/targetedKerberoast (GPL-3.0).
+# The shipped name lives here ([project] name + [project.scripts] keys)
+# and in src/kerbreaper/__init__.py (__app_name__ / __display_name__).
+# build.sh / build-deb.sh read name + version from this file.
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kerbreaper"
+version = "1.0.0"
+description = "KerbReaper — Kerberoast with ACL abuse capabilities (targeted Kerberoasting). A clean, modular remake of ShutdownRepo/targetedKerberoast"
+readme = "README.md"
+license = "GPL-3.0"
+authors = [{ name = "ShutdownRepo (original author)" }]
+requires-python = ">=3.9"
+dependencies = [
+    "impacket",
+    "ldap3",
+    "pyasn1",
+    "rich",
+    "pycryptodome",
+]
+
+[project.scripts]
+kerbreaper = "kerbreaper.cli:main"
+KerbReaper = "kerbreaper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
