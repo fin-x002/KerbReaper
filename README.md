@@ -37,8 +37,7 @@ set one (abusing write permission on the `servicePrincipalName`
 attribute), prints the hash, and deletes the temporary SPN again. This
 is called **targeted Kerberoasting**.
 
-> **Credit:** KerbReaper is a clean, modular remake of
-> [ShutdownRepo/targetedKerberoast](https://github.com/ShutdownRepo/targetedKerberoast)
+> **Credit:** KerbReaper is a clean
 > (GPL-3.0). The original tool did all of this in a single file;
 > KerbReaper splits it into `cli.py`, `ldap_client.py`, `kerberos.py`
 > and `logger.py`, and fixes the original's AES bug (the AES128/AES256
